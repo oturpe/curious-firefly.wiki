@@ -9,20 +9,46 @@ The list of features
 ## Power supply
 Input is unregulated dc voltage somewhere in [7 V, 12 V] range. This is regulated to 5 volts. Fireflys can be daisy chained.
 
+Needs:
+# Power connector
+# Outgoing power connector(?)
+# Regulator + passives
+# Something else?
+
 ## Emit visible light
 Configurable color, use rgb led for this. For the first test model, standard 5 mm rgb led with 20 mA elements is sufficient.
 
+Needs:
+# Rgd led element + resistors
+# Lens?
+# Something else?
+
 ## Emit infrared signal
-Send infrated modulated signal. THis should be done with premade emitter for simplicity.
+Send infrated modulated signal. This should be done with premade emitter for simplicity.
+
+Needs:
+# Infrared led + resistor
+# Perhaps additional driver?
 
 ## Receive infrared signal
 Receive the sent infrared signal. Again, this should be done with premade receiver for simplicity.
+
+Needs:
+# Infrared receiver unit
 
 ## Programming interface
 Interface for easily programming the multiple units at the same time.
 
 ### Options
 _TODO: Choose what to use here?_
+
+#### Infrared
+Perhaps the configuration could be sent through the infrared interface?
+
+_TODO: Find out if this is easy or difficult to do_
+
+#### I2C
+_TODO: Devise a plan_
 
 #### Usart
 Perhaps simple usart communication would work. With protocol like follows:
