@@ -21,4 +21,17 @@ Receive the sent infrared signal. Again, this should be done with premade receiv
 ## Programming interface
 Interface for easily programming the multiple units at the same time.
 
-_TODO: What to use here?_
+### Options
+_TODO: Choose what to use here?_
+
+#### Usart
+Perhaps simple usart communication would work. With protocol like follows:
+
+1. All firefly are connected to the same usart bus
+2. Each firefly has its id set by dip switch
+2. Control box signals which firefly is wants to program by sending its id as a byte
+3. Control box signals if it wants to read or write the firefly
+4. The selected firefly flashes to signal successful selection
+5. Either read or write is performed
+    1. For read, the selected firefly sends the configuration parameters as a sequence of bytes
+    2. For write, the control box sends new configuration parameters as a sequence of bytes
